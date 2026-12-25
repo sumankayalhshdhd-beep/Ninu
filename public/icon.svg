@@ -1,0 +1,18 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ninuGrad" x1="48" y1="48" x2="464" y2="464" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F472A8" />
+      <stop offset="55%" stop-color="#E83E79" />
+      <stop offset="100%" stop-color="#C92862" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="128" fill="url(#ninuGrad)" />
+  <path
+    d="M160 352V186C160 164.8 186.1 154.7 200.4 170.4L311.6 341.6C325.9 357.3 352 347.2 352 326V160"
+    stroke="#FFFFFF"
+    stroke-width="44"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="352" cy="160" r="28" fill="#FFD6E7" />
+</svg>

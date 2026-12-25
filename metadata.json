@@ -1,0 +1,6 @@
+{
+  "name": "NINU",
+  "description": "Share moments, stories, and reels in a warm pink and white social community powered by Firebase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
